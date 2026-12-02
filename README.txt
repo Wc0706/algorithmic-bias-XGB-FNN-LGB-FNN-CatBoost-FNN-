@@ -3,7 +3,7 @@ All datasets related to reactions between linear symmetric ethers and CH₃, H, 
 train__1 (1-10).txt: Training set for reaction rate constants of linear symmetric ethers with CH₃, H, OH, HO₂ radicals.
 test__1 (1-10).txt: Validation set for reaction rate constants of linear symmetric ethers with CH₃, H, OH, HO₂ radicals.
 H/CH3/OH/HO2__test.txt: Test set for reaction rate constants of linear symmetric ethers with CH₃, H,  OH, HO₂ radicals.
-Data format: similarity, four Mordred topological descriptors, temperature and log k (logarithmic rate constant).
+Data format: similarity, four Mordred topological descriptors, temperature and ln k (logarithmic rate constant).
 
 2. Neural network training module: train/
 This folder contains Python codes and shell scripts for model training.
